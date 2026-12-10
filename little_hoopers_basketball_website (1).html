@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Little Hoopers | Learn Basketball</title>
+<style>
+:root{--orange:#f47b35;--navy:#18324b;--cream:#fff8ed;--green:#dff1df;--yellow:#ffe39a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--navy);background:var(--cream);line-height:1.6}
+header{background:#fff;position:sticky;top:0;z-index:5;box-shadow:0 2px 12px #18324b12}
+.nav{max-width:1100px;margin:auto;padding:14px 22px;display:flex;justify-content:space-between;align-items:center;gap:16px}.brand{font-weight:900;font-size:1.35rem;color:var(--navy)}.brand span{color:var(--orange)}
+nav{display:flex;gap:20px;flex-wrap:wrap}nav a{color:var(--navy);text-decoration:none;font-weight:700;font-size:.93rem}nav a:hover{color:var(--orange)}
+.hero{background:linear-gradient(115deg,#ffe6c7,#fff4df 60%,#e3f1df);padding:76px 22px 70px;overflow:hidden}.hero-inner{max-width:1100px;margin:auto;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:35px}.eyebrow{font-weight:800;letter-spacing:2px;text-transform:uppercase;color:#b95722;font-size:.8rem}.hero h1{font-size:clamp(2.7rem,6vw,4.8rem);line-height:1.02;margin:12px 0 18px;letter-spacing:-2px}.hero p{font-size:1.15rem;max-width:570px}.btn{display:inline-block;background:var(--orange);color:white;padding:13px 22px;border-radius:30px;text-decoration:none;font-weight:800;margin-top:12px;box-shadow:0 5px 0 #c75b25}.ball-art{font-size:clamp(9rem,22vw,16rem);text-align:center;filter:drop-shadow(0 14px 8px #9b552c25);transform:rotate(-12deg)}
+section{padding:68px 22px}.wrap{max-width:1100px;margin:auto}.section-head{text-align:center;max-width:680px;margin:0 auto 34px}.section-head h2{font-size:2.25rem;line-height:1.1;margin:0 0 12px}.section-head p{margin:0;color:#53677a}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border-radius:20px;padding:23px;box-shadow:0 8px 24px #18324b0d;border:1px solid #f0e6d8}.card .emoji{font-size:2.7rem}.card h3{margin:8px 0 5px}.card p{margin:0;color:#53677a}.tag{display:inline-block;background:#fff0df;color:#9d4b1e;border-radius:20px;padding:4px 10px;font-size:.78rem;font-weight:800;margin-top:14px}
+.steps{background:var(--green)}.step-list{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.step{background:#fff;border-radius:18px;padding:19px}.number{width:36px;height:36px;background:var(--orange);color:white;border-radius:50%;display:grid;place-items:center;font-weight:900}.step h3{margin:12px 0 5px}.step p{margin:0;color:#53677a;font-size:.94rem}
+.drills{background:#fff}.drill-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.drill{border:2px dashed #f2c18e;border-radius:18px;padding:22px}.drill h3{margin:0 0 7px}.drill p{margin:0 0 10px;color:#53677a}.drill strong{color:#b95722}
+.rules{background:#fff0df}.rules-inner{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}.rules ul{padding-left:22px}.rules li{margin:9px 0}.note{background:white;padding:22px;border-radius:18px;border-left:6px solid var(--orange)}
+.quiz{background:#e8eff8}.quizbox{max-width:650px;margin:auto;background:#fff;padding:26px;border-radius:20px;box-shadow:0 8px 24px #18324b12}.quizbox h3{margin-top:0}.answers{display:grid;gap:10px}.answers button{border:2px solid #dce4ec;background:#fff;padding:12px 15px;border-radius:12px;text-align:left;font-weight:700;color:var(--navy);cursor:pointer}.answers button:hover{border-color:var(--orange);background:#fff8f1}.feedback{font-weight:800;min-height:28px;margin-top:12px}.again{border:0;background:var(--navy);color:#fff;padding:10px 17px;border-radius:22px;font-weight:800;cursor:pointer}
+footer{background:var(--navy);color:#fff;text-align:center;padding:28px 22px}footer p{margin:5px}
+@media(max-width:760px){.hero-inner,.rules-inner{grid-template-columns:1fr;text-align:center}.hero p{margin-left:auto;margin-right:auto}.ball-art{font-size:9rem}.cards{grid-template-columns:1fr}.step-list{grid-template-columns:repeat(2,1fr)}.drill-grid{grid-template-columns:1fr}.nav{align-items:flex-start;flex-direction:column}nav{gap:12px}}
+@media(max-width:430px){.step-list{grid-template-columns:1fr}.hero{padding-top:48px}}
+</style>
+</head>
+<body>
+<header><div class="nav"><div class="brand">🏀 LITTLE <span>HOOPERS</span></div><nav aria-label="Main navigation"><a href="#basics">The Basics</a><a href="#steps">Get Started</a><a href="#drills">Fun Drills</a><a href="#quiz">Mini Quiz</a></nav></div></header>
+<main>
+<section class="hero"><div class="hero-inner"><div><div class="eyebrow">Big fun starts with little steps</div><h1>Learn basketball.<br>Have a ball!</h1><p>A friendly beginner guide for young players. Learn the basics, try easy activities, and remember: practice is about having fun!</p><a class="btn" href="#basics">Let's get started →</a></div><div class="ball-art" aria-label="Basketball illustration" role="img">🏀</div></div></section>
+<section id="basics"><div class="wrap"><div class="section-head"><h2>Basketball basics</h2><p>Every great player starts with a few simple skills. Take your time and celebrate every try!</p></div><div class="cards">
+<article class="card"><div class="emoji">🏀</div><h3>Dribbling</h3><p>Use your fingertips to gently bounce the ball. Try keeping it close to your side while you stand still.</p><span class="tag">Skill 1</span></article>
+<article class="card"><div class="emoji">🙌</div><h3>Passing</h3><p>Share the ball with a teammate. Hold it with two hands and gently push it toward their chest.</p><span class="tag">Skill 2</span></article>
+<article class="card"><div class="emoji">🎯</div><h3>Shooting</h3><p>Face the hoop, look at the target, and use a comfortable two-hand or one-hand shot that feels right for you.</p><span class="tag">Skill 3</span></article>
+</div></div></section>
+<section class="steps" id="steps"><div class="wrap"><div class="section-head"><h2>Your first practice</h2><p>Try these simple steps with a grown-up, coach, or helpful teammate.</p></div><div class="step-list">
+<div class="step"><div class="number">1</div><h3>Get ready</h3><p>Wear comfy sneakers and find a flat, open space with a safe, child-sized ball.</p></div>
+<div class="step"><div class="number">2</div><h3>Warm up</h3><p>Walk, stretch gently, and move your arms and legs to get ready to play.</p></div>
+<div class="step"><div class="number">3</div><h3>Try a skill</h3><p>Practice dribbling, passing, or shooting slowly. It's okay if it takes a few tries!</p></div>
+<div class="step"><div class="number">4</div><h3>Cheer each other</h3><p>Take turns, be kind, and celebrate effort—not just baskets.</p></div>
+</div></div></section>
+<section class="drills" id="drills"><div class="wrap"><div class="section-head"><h2>Fun practice games</h2><p>Keep activities short, playful, and suited to each child's age and ability.</p></div><div class="drill-grid">
+<div class="drill"><h3>🟠 Around-the-world bounce</h3><p>Stand in one spot and try a few gentle bounces. Switch hands when you're ready.</p><strong>Goal:</strong> Get comfortable controlling the ball.</div>
+<div class="drill"><h3>🤝 Partner passing</h3><p>Stand a short, comfortable distance apart and gently chest-pass the ball back and forth.</p><strong>Goal:</strong> Practice sharing and aiming.</div>
+<div class="drill"><h3>⭐ Hoop helper</h3><p>From a close, comfortable spot, take turns trying a soft shot at a child-height hoop.</p><strong>Goal:</strong> Build confidence and coordination.</div>
+<div class="drill"><h3>🚦 Dribble and freeze</h3><p>Dribble slowly while a grown-up says “go.” When they say “freeze,” stop and hold the ball.</p><strong>Goal:</strong> Practice listening and ball control.</div>
+</div></div></section>
+<section class="rules"><div class="wrap rules-inner"><div><div class="eyebrow">Play smart, play kind</div><h2>Basketball safety & good sportsmanship</h2><ul><li>Play in a clear space away from cars, roads, and obstacles.</li><li>Use a ball and hoop that fit the child's size and skill level.</li><li>Take water breaks and stop if you feel unwell or uncomfortable.</li><li>Listen to the coach or supervising grown-up.</li><li>Take turns, include everyone, and never tease someone for missing.</li></ul></div><div class="note"><h3>🏆 The most important rule</h3><p>Have fun and keep learning! You do not need to make every basket to be a great teammate. Effort, kindness, and practice matter.</p></div></div></section>
+<section class="quiz" id="quiz"><div class="wrap"><div class="section-head"><h2>Little Hoopers mini quiz</h2><p>Test what you've learned!</p></div><div class="quizbox"><h3 id="question">What skill means bouncing the ball while you move?</h3><div class="answers" id="answers"><button data-correct="true">Dribbling</button><button>Sleeping</button><button>Passing</button></div><div class="feedback" id="feedback" aria-live="polite"></div><button class="again" id="next" hidden>Try another question</button></div></div></section>
+</main>
+<footer><p><strong>🏀 Little Hoopers</strong></p><p>Learn together. Play together. Grow together.</p><p>Made for young beginners and the grown-ups cheering them on.</p></footer>
+<script>
+const questions=[
+{q:"What skill means bouncing the ball while you move?",a:["Dribbling","Sleeping","Passing"],c:0,why:"That's right! Dribbling means bouncing the ball as you move."},
+{q:"What should you do when a teammate is ready for the ball?",a:["Keep it forever","Pass it to them","Throw it away"],c:1,why:"Great teamwork! Passing helps everyone join the game."},
+{q:"What matters most when you're learning?",a:["Never making a mistake","Being the best every time","Trying, learning, and having fun"],c:2,why:"Exactly! Practice, kindness, and fun are what count."}
+];
+let current=0;
+const question=document.getElementById("question"), answers=document.getElementById("answers"), feedback=document.getElementById("feedback"), next=document.getElementById("next");
+function load(){let item=questions[current];question.textContent=item.q;answers.innerHTML="";item.a.forEach((answer,i)=>{let b=document.createElement("button");b.textContent=answer;b.addEventListener("click",()=>{[...answers.children].forEach(x=>x.disabled=true);if(i===item.c){feedback.textContent=item.why;feedback.style.color="#267343"}else{feedback.textContent="Good try! "+item.why;feedback.style.color="#a34b22"}next.hidden=false});answers.appendChild(b)});feedback.textContent="";next.hidden=true}
+next.addEventListener("click",()=>{current=(current+1)%questions.length;load()});load();
+</script>
+</body></html>
